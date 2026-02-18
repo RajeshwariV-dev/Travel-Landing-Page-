@@ -1,0 +1,542 @@
+
+/* ===== GLOBAL RESPONSIVE RULES ===== */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%; /* uses rem */
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+body {
+  overflow-x: hidden;
+}
+/* ===== GLOBAL RESPONSIVE RULES ===== */
+
+.navbar-nav .nav-link {
+    padding: 0.5rem 0;
+    align-items: center;
+}
+
+.herosection {
+    display: flex;
+    height: 300px;
+    width: 100%;
+    margin:50px 150px;
+    padding:10px 10px;
+    justify-content:space-between;
+    height: 600px;
+    width: 1000px;
+    
+}
+.lefthero{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+}
+.lefthero p{
+    margin-top: 10px;
+    font-size: medium;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.lefthero button{
+    margin-top: 50px;
+    padding: 10px;
+    border-color: orange;
+    color: rgb(239, 151, 37);
+    border-radius: 10px;
+
+}
+.righthero{
+    height:500px;
+    width:500px;
+    
+}
+.righthero img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 600px;
+}
+.heroban{
+    display: flex;
+    border:2px solid rgb(236, 234, 234);
+    padding:20px 20px;
+    background-color: azure;
+    justify-content: space-around;
+    width:800px;
+    height:80px;
+    text-align: center;
+    margin-left:350px;
+    border-radius: 10px;
+    gap:20px;
+}
+.banlist{
+    display: flex;
+    gap:100px;
+    list-style-type: none;
+    font-weight: bold;
+}
+.midbanner{
+    margin-top: 80px;
+    height:500px;
+    width:100%;
+    background-color: azure;
+}
+.midbanner h1{
+   padding:50px;
+   text-align: center;
+}
+.midbanner p{
+    text-align: center;
+}
+.card-list{
+    border-radius: 10px;
+    padding:20px 20px;
+    margin-left:180px;
+    background-color: rgb(226, 251, 255);
+    
+}
+.card-list h2{
+    font-size:20px;
+    margin-top: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.card-list p{
+    font-size:12px;
+    font-family:serif;
+}
+
+.dealbanner{
+    margin-top:30px;
+    
+}
+.dealcards{
+    margin:20px 30px;
+    height:370px;
+    width:200px;
+    border:1px solid rgb(244, 240, 240);
+    border-radius: 20px;
+}
+.dealcards img{
+    height: 100%;
+    width:100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.dealcards p{
+   font-size: 15px;
+   font-weight: bold;
+}
+.city{
+    margin: 10px;
+   font-size: 15px;
+   font-weight: lighter;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.dealcards h4{
+   margin-top:10px;
+   font-size: 15px;
+   font-weight: lighter;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.dealcards button{
+    background-color: rgb(241, 224, 192);
+    color:rgb(198, 129, 2);
+}
+
+.vacationcards{
+    margin:20px 30px;
+    height:330px;
+    width:212px;
+    border:1px solid rgb(244, 240, 240);
+    border-radius: 20px;
+}
+.vacationcards .img{
+    padding:20px 22px;
+    height: 100%;
+    width:100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.vacationcards p{
+   font-size: 15px;
+   font-weight: bold;
+   padding:1px;
+}
+.vacationcards-list{
+   gap:60px;
+}
+.feedbackbanner{
+    margin-top: 80px;
+    height:300px;
+    width:100%;
+    background-color: azure;
+}
+.feedcontent{
+    height:200px;
+    width:450px;
+    padding:30px;
+    background-color: rgb(217, 228, 228);
+    border-radius: 10px;
+}
+.blogbanner{
+    margin-top: 80px;
+}
+.blogcard{
+    margin: 20px 70px;
+    height:300px;
+    width:210px;
+    border-radius:10px;
+}
+.contact-section{
+   margin-top: 50px;
+}
+.contact-content{
+    margin: 50px 400px;
+    text-align: center;
+    height:250px;
+    width:500px;
+    color: aliceblue;
+    background-color: orange;
+    border-radius: 20px;  
+}
+.foo{
+    margin-top: 80px;
+}
+.title{
+    font-size:20px;
+    font-family:Arial, Helvetica, sans-serif;
+    margin-left:30px;
+    font-weight: bold;
+}
+.foo-list h1 {
+    font-size:15px;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+.foo-list {
+    font-size:10px;
+    font-family:Arial, Helvetica, sans-serif;
+    margin-left:30px;
+    font-weight: lighter;
+    list-style-type: none;
+}
+
+
+/* ===== TABLET ===== */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .navbar {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  .herosection {
+    width: 100%;
+    margin: 40px auto;
+    height: auto;
+    gap: 2rem;
+  }
+
+  .righthero {
+    width: 45%;
+    height: auto;
+  }
+
+  .lefthero {
+    width: 55%;
+  }
+
+  .heroban {
+    width: 90%;
+    margin: 20px auto;
+  }
+
+  .banlist {
+    gap: 3rem;
+    font-size: 0.95rem;
+  }
+
+  .cards {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+  }
+
+  .card-list {
+    margin-left: 0;
+    width: 40%;
+    height:40%;
+  }
+ .dealbanner{
+    margin-top:12rem;
+ }
+  
+  .dealcards,
+  .vacationcards,
+  .blogcard {
+    margin:2%;
+  }
+
+  .contact-content {
+    width: 80%;
+    margin: 40px auto;
+  }
+}
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+
+  html {
+    font-size: 90%;
+  }
+
+  /* HERO */
+  .herosection {
+    flex-direction: column;
+    width: 95%;
+    margin: 20px auto;
+    height: auto;
+    text-align: center;
+  }
+
+  .lefthero,
+  .righthero {
+    width: 100%;
+    padding: 0.5rem;
+  }
+
+  .righthero {
+    height: auto;
+  }
+
+  .lefthero h1 {
+    font-size: 2rem;
+    line-height: 1.3;
+  }
+
+  /* HERO BAN */
+  .heroban {
+    flex-direction: column;
+    width: 95%;
+    height: auto;
+    margin: 20px auto;
+    padding: 1rem;
+  }
+
+  .banlist {
+    flex-direction: column;
+    gap: 1rem;
+  }
+   /* MID BANNER */
+  .midbanner {
+    height: auto;
+    padding-bottom: 2rem;
+  }
+
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card-list {
+    margin-left: 0;
+    width: 90%;
+  }
+
+  /* DEAL + VACATION + BLOG CARDS */
+  .d-flex {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .dealcards,
+  .vacationcards,
+  .blogcard {
+    width: 85%;
+    margin: 1rem auto;
+  }
+  .dealcards {
+    align-items: center;
+    width: 100%;
+    height: auto;              /* allow content to grow */
+    margin: 1rem auto;
+    padding-bottom: 1rem;
+  }
+
+  .dealcards img {
+    width: 100%;
+    height: auto;              /* prevent image distortion */
+    display: block;
+  }
+
+  /* spacing inside card */
+  .dealcards .d-flex {
+    flex-wrap: wrap;           /* prevents overlap */
+    gap: 0.5rem;
+  }
+
+  .dealcards h4,
+  .dealcards p,
+  .dealcards h6 {
+    font-size: 0.95rem;
+  }
+
+  .dealcards button {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.9rem;
+  }
+
+  /* rating section alignment */
+  .dealcards .d-flex.justify-content-between {
+    align-items: center;
+  }
+
+  .vacationcards {
+    width:500%;
+    height:40%;              /* allow content to expand */
+    margin: 1rem auto;
+    padding-bottom: 1rem;
+   
+  }
+
+  .vacationcards .img {
+    width: 100%;
+    height: auto;              /* responsive image */
+    padding: 1rem;
+    display: block;
+  }
+
+  /* first row (title + price) */
+  .vacationcards-list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;           /* prevent overlap */
+    gap: 0.5rem;
+    padding: 0 1rem;
+  }
+
+  /* bottom row */
+  .vacationcards > .d-flex {
+     flex-wrap: wrap; 
+    justify-content: space-between;
+    padding: 0 1rem;
+  }
+
+  .vacationcards p {
+    font-size: 1rem;
+  }
+
+  .vacationcards svg {
+    flex-shrink: 0;
+  }
+
+
+  /* FEEDBACK */
+  .feedbackbanner {
+    height: auto;
+    padding: 1.5rem 0;
+  }
+
+  .feedcontent {
+    width: 90%;
+    height: auto;
+  }
+
+  /* CONTACT */
+
+  .contact-content {
+    width: 90%;
+    height: auto;
+    margin: 20px auto;
+    padding: 1rem;
+    border-radius: 1rem;
+  }
+
+  .contact-content h3 {
+    font-size: 1.5rem;
+    line-height: 1.4;
+    padding: 0.5rem 0;
+  }
+
+  /* INPUT AREA */
+  .contact-content .d-flex {
+    display: flex;
+    flex-direction: column;   /* stack items vertically */
+    align-items: center;
+    gap: 0.8rem !important;
+
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 auto !important;
+    padding: 1rem !important;
+  }
+
+  .contact-content p {
+    margin: 0;
+    font-size: 1rem;
+    text-align: center;
+  }
+
+  .contact-content svg {
+    height: 24px;
+    width: 24px;
+  }
+
+  .contact-content button {
+    width: 100%;
+    max-width: 220px;
+  }
+
+  /* prevent footer overlap */
+  .contact-section {
+    margin-bottom: 2rem;
+  }
+
+  
+  /* FOOTER */
+
+  .foo {
+    text-align: center;
+  }
+
+  /* main footer row */
+  .foo .d-flex {
+    display: flex;
+    flex-direction: column;
+    align-items: center;   /* horizontal center */
+    justify-content: center;
+    margin: 0 auto !important;
+    gap: 2rem;
+  }
+
+  /* remove desktop spacing */
+  .foo-list {
+    margin-left: 0 !important;
+    text-align: center;
+  }
+
+  .title {
+    margin-left: 0 !important;
+    text-align: center;
+  }
+
+  /* center small text */
+  .foo p {
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  /* bottom copyright row */
+  .foo .d-flex.justify-content-between {
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: center;
+  }
+}
